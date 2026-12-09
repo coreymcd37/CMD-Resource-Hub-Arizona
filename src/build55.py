@@ -141,9 +141,14 @@ out = f'''<!doctype html>
 <meta property="og:description" content="{meta_desc}">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="{C.SITE_URL}assets/screenshots/desktop.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="CMD Resource Hub Arizona on a desktop screen">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{meta_title}">
 <meta name="twitter:description" content="{meta_desc}">
+<meta name="twitter:image" content="{C.SITE_URL}assets/screenshots/desktop.png">
 <script type="application/ld+json">{LD}</script>
 <style>{CSS}</style>
 </head>
